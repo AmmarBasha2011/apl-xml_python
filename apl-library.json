@@ -1,0 +1,20 @@
+{
+  "name": "xml_python",
+  "package": "xml-python",
+  "version": "1.0.0",
+  "title": "مكتبة xml_python للغة APL",
+  "description": "مكتبة xml_python للغة APL. كلمات عربية للغة APL تلف حزمة xml_python.",
+  "entry": "xml_python_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "xml-python"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "xml_python"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-xml_python"
+}
